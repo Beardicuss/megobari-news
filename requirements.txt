@@ -1,0 +1,37 @@
+# News Megobari — System Requirements
+# ─────────────────────────────────────────────────────────────
+# This is a Node.js project. The requirements below are for
+# runtime and tooling only. Python is NOT used.
+
+# ─── RUNTIME ──────────────────────────────────────────────
+Node.js >= 18.17.0
+npm    >= 9.0.0
+
+# ─── NPM DEPENDENCIES (see package.json for exact versions) ─
+next == 14.2.5
+react == 18.3.1
+react-dom == 18.3.1
+
+# ─── DEV DEPENDENCIES ──────────────────────────────────────
+typescript == 5.4.5
+@types/node == 20.x
+@types/react == 18.x
+@types/react-dom == 18.x
+eslint == 8.x
+eslint-config-next == 14.2.5
+
+# ─── EXTERNAL SERVICES ─────────────────────────────────────
+# Google Fonts CDN (Noto Sans Georgian) — loaded via CSS @import
+# No API keys required to run locally.
+
+# ─── BROWSER SUPPORT ───────────────────────────────────────
+# Chrome >= 94
+# Firefox >= 93
+# Safari >= 15
+# Edge >= 94
+# (backdrop-filter CSS requires these versions for glass effects)
+
+# ─── DEPLOYMENT ────────────────────────────────────────────
+# Recommended: Vercel (zero-config Next.js deployment)
+# Alternative: Any Node.js host (Railway, Fly.io, AWS, GCP)
+# Docker: Node 18-alpine base image works well
